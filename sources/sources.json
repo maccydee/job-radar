@@ -3,10 +3,10 @@
   "note": "employer boards discovered from Common Crawl's columnar index and verified live; keyword-driven platforms are templates expanded from your own titles",
   "version": 6,
   "validated": "2026-08-25",
-  "checked": "2026-11-08",
-  "boards": 19921,
+  "checked": "2026-11-15",
+  "boards": 19924,
   "pruned": 0,
-  "grown": 2
+  "grown": 3
  },
  "sources": [
   {
@@ -42944,6 +42944,14 @@
    "url": "https://boards-api.greenhouse.io/v1/boards/hearcom/jobs?content=true&pay_transparency=true",
    "platform": "greenhouse",
    "country": "US"
+  },
+  {
+   "company": "Hearst UK",
+   "url": "https://boards-api.greenhouse.io/v1/boards/hearst/jobs?content=true&pay_transparency=true",
+   "platform": "greenhouse",
+   "sector": "media",
+   "country": "UK",
+   "domain": "hearst.co.uk"
   },
   {
    "company": "Heart + Paw",
@@ -87842,6 +87850,14 @@
    "country": "US"
   },
   {
+   "company": "Advanced Research and Invention Agency",
+   "url": "https://aria.pinpointhq.com/postings.json",
+   "platform": "pinpoint",
+   "sector": "public-sector",
+   "country": "UK",
+   "domain": "aria.org.uk"
+  },
+  {
    "company": "Armstrongwatson",
    "url": "https://armstrongwatson.pinpointhq.com/postings.json",
    "platform": "pinpoint",
@@ -113390,6 +113406,14 @@
    "platform": "workday",
    "sector": "education",
    "country": "US"
+  },
+  {
+   "company": "Collinson Group",
+   "url": "https://collinsongroup.wd103.myworkdayjobs.com/wday/cxs/collinsongroup/The_Collinson_Group_External/jobs",
+   "platform": "workday",
+   "sector": "travel",
+   "country": "UK",
+   "domain": "collinsongroup.com"
   },
   {
    "company": "Colorado State University",
