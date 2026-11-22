@@ -3,10 +3,10 @@
   "note": "employer boards discovered from Common Crawl's columnar index and verified live; keyword-driven platforms are templates expanded from your own titles",
   "version": 6,
   "validated": "2026-08-25",
-  "checked": "2026-11-15",
-  "boards": 19924,
+  "checked": "2026-11-22",
+  "boards": 19925,
   "pruned": 0,
-  "grown": 3
+  "grown": 1
  },
  "sources": [
   {
@@ -21425,6 +21425,14 @@
    "company": "Baufest",
    "url": "https://baufest.avature.net/jobs/SearchJobs/?jobRecordsPerPage=50",
    "platform": "avature"
+  },
+  {
+   "company": "Bloomberg",
+   "url": "https://bloomberg.avature.net/careers/SearchJobs/?jobRecordsPerPage=50",
+   "platform": "avature",
+   "sector": "technology",
+   "country": "UK",
+   "domain": "bloomberg.com"
   },
   {
    "company": "Bradyplus",
