@@ -3,10 +3,10 @@
   "note": "employer boards discovered from Common Crawl's columnar index and verified live; keyword-driven platforms are templates expanded from your own titles",
   "version": 6,
   "validated": "2026-08-25",
-  "checked": "2026-11-22",
-  "boards": 19925,
+  "checked": "2026-11-29",
+  "boards": 19928,
   "pruned": 0,
-  "grown": 1
+  "grown": 3
  },
  "sources": [
   {
@@ -40954,6 +40954,14 @@
    "platform": "greenhouse"
   },
   {
+   "company": "Forvis Mazars UK",
+   "url": "https://boards-api.greenhouse.io/v1/boards/forvismazars/jobs?content=true&pay_transparency=true",
+   "platform": "greenhouse",
+   "sector": "professional-services",
+   "country": "UK",
+   "domain": "forvismazars.com"
+  },
+  {
    "company": "Forward",
    "url": "https://boards-api.greenhouse.io/v1/boards/forwardnetworks/jobs?content=true&pay_transparency=true",
    "platform": "greenhouse",
@@ -49509,6 +49517,14 @@
    "url": "https://boards-api.greenhouse.io/v1/boards/ninjatradercontractors/jobs?content=true&pay_transparency=true",
    "platform": "greenhouse",
    "country": "ES"
+  },
+  {
+   "company": "Nintendo",
+   "url": "https://boards-api.greenhouse.io/v1/boards/nintendo/jobs?content=true&pay_transparency=true",
+   "platform": "greenhouse",
+   "sector": "media",
+   "country": "UK",
+   "domain": "nintendo.com"
   },
   {
    "company": "Nintendo European Research and Development",
@@ -100294,6 +100310,14 @@
    "platform": "teamtailor",
    "sector": "retail",
    "country": "UK"
+  },
+  {
+   "company": "Pizza Pilgrims",
+   "url": "https://pizzapilgrims.teamtailor.com/jobs.rss?per_page=200",
+   "platform": "teamtailor",
+   "sector": "hospitality",
+   "country": "UK",
+   "domain": "pizzapilgrims.co.uk"
   },
   {
    "company": "PKF Smith Cooper",
