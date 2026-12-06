@@ -3,10 +3,10 @@
   "note": "employer boards discovered from Common Crawl's columnar index and verified live; keyword-driven platforms are templates expanded from your own titles",
   "version": 6,
   "validated": "2026-08-25",
-  "checked": "2026-11-29",
-  "boards": 19928,
+  "checked": "2026-12-06",
+  "boards": 19930,
   "pruned": 0,
-  "grown": 3
+  "grown": 2
  },
  "sources": [
   {
@@ -3748,6 +3748,14 @@
    "url": "https://api.ashbyhq.com/posting-api/job-board/clearly-ai?includeCompensation=true",
    "platform": "ashby",
    "country": "US"
+  },
+  {
+   "company": "Cleo AI",
+   "url": "https://api.ashbyhq.com/posting-api/job-board/cleo-2?includeCompensation=true",
+   "platform": "ashby",
+   "sector": "technology",
+   "country": "UK",
+   "domain": "meetcleo.com"
   },
   {
    "company": "Clera",
@@ -100080,6 +100088,14 @@
    "url": "https://textron.taleo.net/careersection/textron/jobsearch.ftl?lang=en",
    "platform": "taleo",
    "country": "US"
+  },
+  {
+   "company": "4C Associates",
+   "url": "https://4cassociates.teamtailor.com/jobs.rss?per_page=200",
+   "platform": "teamtailor",
+   "sector": "professional-services",
+   "country": "UK",
+   "domain": "4cassociates.com"
   },
   {
    "company": "Almond",
