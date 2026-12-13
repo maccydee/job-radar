@@ -3,10 +3,10 @@
   "note": "employer boards discovered from Common Crawl's columnar index and verified live; keyword-driven platforms are templates expanded from your own titles",
   "version": 6,
   "validated": "2026-08-25",
-  "checked": "2026-12-06",
-  "boards": 19930,
+  "checked": "2026-12-13",
+  "boards": 19931,
   "pruned": 0,
-  "grown": 2
+  "grown": 1
  },
  "sources": [
   {
@@ -87338,6 +87338,14 @@
    "platform": "phenom",
    "sector": "finance",
    "country": "US"
+  },
+  {
+   "company": "BAE Systems",
+   "url": "https://jobs.baesystems.com/gb/en/search-results?s=1",
+   "platform": "phenom",
+   "sector": "public-sector",
+   "country": "UK",
+   "domain": "baesystems.com"
   },
   {
    "company": "BAM UK & Ireland",
