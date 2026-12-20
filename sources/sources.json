@@ -3,10 +3,10 @@
   "note": "employer boards discovered from Common Crawl's columnar index and verified live; keyword-driven platforms are templates expanded from your own titles",
   "version": 6,
   "validated": "2026-08-25",
-  "checked": "2026-12-13",
-  "boards": 19931,
+  "checked": "2026-12-20",
+  "boards": 19934,
   "pruned": 0,
-  "grown": 1
+  "grown": 3
  },
  "sources": [
   {
@@ -21922,6 +21922,14 @@
    "company": "Xerox",
    "url": "https://xerox.avature.net/en_US/careers/SearchJobs/?jobRecordsPerPage=50",
    "platform": "avature"
+  },
+  {
+   "company": "Astroscale",
+   "url": "https://astroscale.bamboohr.com/careers/list",
+   "platform": "bamboohr",
+   "sector": "telecoms",
+   "country": "UK",
+   "domain": "astroscale.com"
   },
   {
    "company": "IP Group",
@@ -87645,6 +87653,14 @@
    "domain": "livanova.com"
   },
   {
+   "company": "Lowe's",
+   "url": "https://talent.lowes.com/gb/en/search-results?s=1",
+   "platform": "phenom",
+   "sector": "retail",
+   "country": "UK",
+   "domain": "lowes.com"
+  },
+  {
    "company": "Mace Group",
    "url": "https://careers.macegroup.com/gb/en/search-results?s=1",
    "platform": "phenom",
@@ -87826,6 +87842,14 @@
    "sector": "industry",
    "country": "UK",
    "domain": "thalesgroup.com"
+  },
+  {
+   "company": "The Walt Disney Company",
+   "url": "https://join.disneycareers.com/gb/en/search-results?s=1",
+   "platform": "phenom",
+   "sector": "media",
+   "country": "UK",
+   "domain": "disney.com"
   },
   {
    "company": "Thermo Fisher Scientific",
