@@ -3,10 +3,10 @@
   "note": "employer boards discovered from Common Crawl's columnar index and verified live; keyword-driven platforms are templates expanded from your own titles",
   "version": 6,
   "validated": "2026-08-25",
-  "checked": "2026-12-20",
-  "boards": 19934,
+  "checked": "2026-12-28",
+  "boards": 19936,
   "pruned": 0,
-  "grown": 3
+  "grown": 2
  },
  "sources": [
   {
@@ -21423,6 +21423,14 @@
    "company": "Avature",
    "url": "https://careers.avature.net/en_US/main/SearchJobs/?jobRecordsPerPage=50",
    "platform": "avature"
+  },
+  {
+   "company": "Baker McKenzie",
+   "url": "https://careers.bakermckenzie.com/en_US/opportunities/SearchJobs/?jobRecordsPerPage=50",
+   "platform": "avature",
+   "sector": "legal",
+   "country": "UK",
+   "domain": "bakermckenzie.com"
   },
   {
    "company": "Bakermckenzie",
@@ -87920,6 +87928,14 @@
    "sector": "public-sector",
    "country": "UK",
    "domain": "aria.org.uk"
+  },
+  {
+   "company": "Ambition Institute",
+   "url": "https://ambition.pinpointhq.com/postings.json",
+   "platform": "pinpoint",
+   "sector": "education",
+   "country": "UK",
+   "domain": "ambition.org.uk"
   },
   {
    "company": "Armstrongwatson",
